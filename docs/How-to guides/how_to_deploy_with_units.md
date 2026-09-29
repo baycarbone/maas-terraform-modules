@@ -6,7 +6,7 @@ This guide walks through how to deploy individual Terraform modules using Terrag
 
 - Ensure you have met all [prerequisites](../../README.md#prerequisites) in the root README.
 
-## Option 1: Scaffold from the catalog (recommended)
+## Scaffold from the catalog
 
 Create a directory structure that mirrors the one below. Populate `root.hcl`, you can use the one found in [examples/root.hcl](../../examples/root.hcl):
 
@@ -27,18 +27,6 @@ Browse the interactive UI, select the module you need, and scaffold it. This gen
 Fill in the required values and apply:
 
 ```bash
-terragrunt run apply
-```
-
-## Option 2: Use example units directly
-
-Clone or copy the [example units](../../examples/units/) directory (including `root.hcl` one level up).
-
-Navigate to the unit you want to deploy and fill in required values marked with `# TODO`:
-
-```bash
-cd examples/units/maas-deploy
-# Edit terragrunt.hcl
 terragrunt run apply
 ```
 
