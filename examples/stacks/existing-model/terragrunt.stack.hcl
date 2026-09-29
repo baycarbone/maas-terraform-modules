@@ -28,9 +28,12 @@ unit "maas_deploy" {
   path = "maas-deploy"
 
   values = {
-    // This version here is used as the version passed down to the unit
-    // to use when fetching the OpenTofu/Terraform module.
-    version = "main"
+    // This reference here is used as the git reference passed down to 
+    // the unit to use when fetching the OpenTofu/Terraform module.
+    // A branch name is used as reference in this example, but for a
+    // production deployment, a tag or commit hash should be used instead 
+    // for reproducible deployments.
+    module_ref = "main"
 
     // Existing controller: provide credentials directly instead of a
     // juju_bootstrap_path dependency, since the controller is not managed here.
