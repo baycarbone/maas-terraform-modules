@@ -1,8 +1,9 @@
 provider "maas" {
-  api_key          = var.maas.api_key
-  api_url          = var.maas.api_url
-  skip_api_checks  = var.maas.skip_api_checks
-  tls_ca_cert_path = var.maas.tls_ca_cert_path
+  api_key                  = var.maas.api_key
+  api_url                  = var.maas.api_url
+  skip_api_checks          = var.maas.skip_api_checks
+  tls_ca_cert_path         = var.maas.tls_ca_cert_path
+  tls_insecure_skip_verify = var.maas.tls_insecure_skip_verify
 }
 
 locals {
